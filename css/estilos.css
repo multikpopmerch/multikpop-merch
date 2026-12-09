@@ -1,0 +1,430 @@
+
+/* 1. CONFIGURACIÓN GENERAL */
+
+* 
+{
+    
+box-sizing: border-box;
+
+}
+
+
+
+body {
+    margin: 0;
+     
+font-family: "Trebuchet MS", Arial, sans-serif;   background-color: #100d18;
+    
+
+background-image: url("../img/fondo-luna.jpg");
+    background-size: cover;
+    
+
+background-position: center;
+    background-attachment: fixed;
+    color: white;
+    
+
+font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* 2. CABECERA */
+
+
+.encabezado {
+    
+background: rgba(20, 12, 25, 0.45);  
+color: white;
+    
+text-align: center;
+    
+padding: 25px;
+    
+backdrop-filter: blur(10px);
+
+}
+
+
+.encabezado h1 {
+    font-size: 2rem;
+}
+
+}
+.encabezado h1 span {
+    
+color: #e8a0bd;
+
+}
+
+
+.encabezado p {
+    
+color: #e8c4d5;
+    
+letter-spacing: 5px;
+
+}
+
+
+/* 3. MENÚ */
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+gap: 35px;
+    background: rgba(85, 20, 48, 0.55);
+    padding: 15px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: "Segoe UI",Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 
+
+1px;
+}
+
+/* 4. CONTENIDO PRINCIPAL */
+
+
+main {
+    max-width: 1150px;
+    
+margin: 30px auto;
+    padding: 25px;
+    
+background: rgba(20, 15, 28, 0.30);  
+border: 1px solid rgba(255,255,255,0.20);
+    
+border-radius: 20px;
+    
+backdrop-filter: blur(8px);
+    
+box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+
+}
+section, aside {
+    
+background: rgba(255,255,255,0.10);
+
+border: 1px solid rgba(255,255,255,0.20);    
+border-radius: 15px;
+    
+padding: 25px;
+    
+margin-bottom: 25px;
+
+}
+
+
+h2 {
+    
+color: #f0a9c5;
+    
+border-bottom: 1px solid rgba(240,169,197,0.5);
+    
+padding-bottom: 10px;
+
+text-align: center;
+}
+
+
+/* 5. PORTADA */
+
+
+.portada {
+    
+text-align: center;
+    
+padding: 55px 25px;
+
+}
+
+
+.boton {
+    display: inline-block;
+    
+background: #8d244d;
+    
+color: white;
+    
+padding: 12px 25px;
+    
+border-radius: 25px;
+    
+text-decoration: none;
+    
+font-weight: bold;
+
+}
+
+
+.boton:hover {
+    
+background: #c34d7c;
+
+}
+
+
+/* 6. GALERÍA */
+
+
+.galeria {
+    display: grid;
+    
+grid-template-columns: repeat(4, 1fr);
+    
+gap: 18px;
+
+}
+
+
+.tarjeta-artista, .tarjeta-producto {
+    
+text-align: center;
+    
+margin: 10px;
+    padding: 12px;
+    
+background: rgba(255,255,255,0.12);
+
+border: 1px solid rgba(255,255,255,0.22);   
+border-radius: 15px;
+
+}
+
+
+.tarjeta-artista img {
+    width: 100%;
+    
+height: 250px;
+    
+object-fit: cover;
+    
+border-radius: 10px;
+
+}
+
+
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 220px;
+    
+object-fit: cover;
+    
+border-radius: 10px;
+
+}
+
+
+
+figcaption {
+    color: #ffd1e1;
+    
+font-weight: bold;
+    
+margin-top: 10px;
+
+}
+
+
+/* 7. LISTAS */
+
+
+main ul {
+    display: grid;
+    
+grid-template-columns: repeat(2, 1fr);
+    
+gap: 12px;
+    
+padding-left: 25px;
+
+}
+
+
+main li {
+    background: rgba(130, 45, 80, 0.35);
+    
+padding: 12px;
+    
+border-radius: 8px;
+
+}
+
+
+dt {
+    color: #f0a9c5;
+    
+font-weight: bold;
+    
+margin-top: 12px;
+
+}
+
+
+/* 8. IMÁGENES Y VIDEO */
+
+
+img, video, iframe {
+    max-width: 100%;
+
+}
+
+
+video, iframe {
+    border-radius: 12px;
+
+}
+
+
+/* 9. PIE DE PÁGINA */
+
+
+footer {
+    
+background: rgba(20, 12, 25, 0.45);    
+color: #f5c5d8;
+    
+text-align: center;
+    
+padding: 20px;
+
+}
+
+
+/* 10. TABLAS Y FORMULARIOS */
+
+
+table {
+    width: 100%;
+    
+border-collapse: collapse;
+
+}
+
+
+th, td {
+    border: 1px solid rgba(255,255,255,0.3);
+    
+padding: 12px;
+    
+text-align: left;
+
+}
+
+
+th {
+    background: #762442;
+    
+color: white;
+
+}
+
+
+form {
+    display: flex;
+    
+flex-direction: column;
+    
+gap: 10px;
+    
+max-width: 500px;
+
+}
+
+
+input, select, textarea {
+    padding: 10px;
+    
+border: 1px solid #d88ba9;
+    
+border-radius: 7px;
+    
+font-size: 1rem;
+
+}
+
+
+form label {
+    color: #ffd1e1;
+    
+font-weight: bold;
+
+}
+
+
+button {
+    background: #8d244d;
+    
+color: white;
+    
+border: none;
+    
+padding: 12px;
+    
+border-radius: 8px;
+    
+font-weight: bold;
+    
+cursor: pointer;
+
+}
+
+
+button:hover {
+    background: #c34d7c;
+
+}
+
+
+/* 11. DISEÑO PARA MÓVILES */
+
+
+@media (max-width: 700px) {
+    
+nav {
+        flex-direction: column;
+        
+align-items: center;
+        
+gap: 10px;
+    
+}
+
+    
+.galeria {
+        grid-template-columns: repeat(2, 1fr);
+
+}
+
+    
+main ul {
+        grid-template-columns: 1fr;
+    
+}
+
+    
+main {
+        margin: 10px;
+        
+padding: 15px;
+    
+}
+
+    
+.encabezado h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    letter-spacing: 4px;
+}
