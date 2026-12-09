@@ -1,0 +1,37 @@
+﻿
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0">
+    <channel>
+
+        <title>MULTIPOP MERCH</title>
+        <link>https://www.example.com/</link>
+        <description>Novedades de nuestra tienda de productos K-pop.</description>
+        <language>es</language>
+
+        <item>
+            <title>Nuevos productos de ASTRO</title>
+            <description>Descubre nuestros nuevos artículos de ASTRO.</description>
+            <link>https://www.example.com/astro</link>
+            <pubDate>Wed, 09 Dec 2026 10:00:00 +0100</pubDate>
+            <guid>https://www.example.com/astro</guid>
+        </item>
+
+        <item>
+            <title>Nuevos álbumes de Stray Kids</title>
+            <description>Conoce los álbumes disponibles en nuestra tienda.</description>
+            <link>https://www.example.com/stray-kids</link>
+            <pubDate>Wed, 09 Dec 2026 11:00:00 +0100</pubDate>
+            <guid>https://www.example.com/stray-kids</guid>
+        </item>
+
+        <item>
+            <title>Nuevos pósteres de K-pop</title>
+            <description>Descubre nuestros pósteres de tus grupos favoritos.</description>
+            <link>https://www.example.com/posters</link>
+            <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+            <guid>https://www.example.com/posters</guid>
+        </item>
+
+    </channel>
+</rss>
